@@ -1,0 +1,2 @@
+Put your photo in this folder and name it profile.jpg.
+The final path must be: assets/profile.jpg
